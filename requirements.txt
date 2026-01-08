@@ -1,4 +1,4 @@
-Flask==2.0.1
+Flask==2.2.5
 numpy
 pyyaml
 requests
@@ -11,6 +11,6 @@ python-xlib
 opencv-python
 
 # needed for unix socket support, WSGI server
-Werkzeug==2.0.1  
+Werkzeug==3.1.5  
 compress_pickle
 objathor
